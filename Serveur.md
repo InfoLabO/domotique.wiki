@@ -25,6 +25,7 @@ Les requêtes `list`, `info`, `get`, `set` sont réservées aux modules de scrip
 ### `register`
 
 `register` attend dans le champ data les informations suivantes :
+* `name` : identifiant unique du module (fourni pas le module et défini par l'utilisateur),
 * `out` : contient l'ensemble des données de sortie du module (valeur issue d'un capteur, état interne du module, ...),
 * `in` : contient l'ensemble des données d'entrée du module (commande, paramétrage interne, ...),
 * `event` : contient l'ensemble des événements que le module peut émettre,
