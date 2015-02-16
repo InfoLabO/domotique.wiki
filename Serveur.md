@@ -1,10 +1,10 @@
-Tous les messages utilisent le format de données [JSON](http://fr.wikipedia.org/wiki/JavaScript_Object_Notation).
+Tous les messages utilisent le format de données [JSON](http://json.org/).
 
 Les messages ont la même structure de base :
 ```
 {
-   "type" : "xxx",
-   "data" : "yyyy"
+   "type": "xxx",
+   "data": "yyyy"
 }
 ```
 "xxx" étant le type de message et "yyy" la structure contenant les informations associées.
@@ -21,6 +21,35 @@ Les différents types de requêtes disponibles sont :
 * `throw` : transmettre un événement au serveur.
 
 Les requêtes `list`, `info`, `get`, `set` sont réservées aux modules de scripting / interface.
+
+### `register`
+
+`register` attend dans le champ data les informations suivantes :
+* `out` : contient l'ensemble des données de sortie du module (valeur issue d'un capteur, état interne du module, ...),
+* `in` : contient l'ensemble des données d'entrée du module (commande, paramétrage interne, ...),
+* `event` : contient l'ensemble des événements que le module peut émettre,
+* `listener` : est à `true` si le module souhaite être notifié des événements (tous, le serveur transmettra tous les `throw` qu'il reçoit par des `NOTIFY`).
+
+`listener` est réservé aux modules de scripting / interface.
+
+le format d'une donnée est le suivant :
+```
+{"name":"temperature", "type":"float"}
+```
+
+Exemple : enregistrer un capteur de température avec seuil
+```
+{
+   "type": "register",
+   "data": {
+      "name": "tempJardin"
+      "out": [ {"temperature": "float"},
+               {"seuil": "float"} ],
+      "in": [ {"seuil" : "float"} ],
+      "event" : [ "over", "under" ]
+   }
+}
+```
 
 ## Messages émis par le serveur
 
