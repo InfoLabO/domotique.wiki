@@ -3,20 +3,18 @@ Tous les messages utilisent le format de données [JSON](http://json.org/).
 Les messages ont la même structure de base :
 ```
 {
-   "type": "xxx",
-   "data": "yyyy"
+   "id": "xxx",
+   "type": "yyy",
+   "data": "zzz"
 }
 ```
-"xxx" étant le type de message et "yyy" la structure contenant les informations associées.
+"xxx" étant un identifiant unique commençant par le `name` du module, "yyy" le type de message et "yyy" la structure contenant les informations associées.
 
 ## Requêtes auprès du serveur
 
 Les différents types de requêtes disponibles sont :
 * `register` : enregistrer un module auprès du serveur,
-
-voir section ci-dessous
 * `unregister` : retirer un module auprès du serveur,
-** le `"data"` de cette requête doit contenir le `"name"` du module à retirer.
 * `list` : lister les modules enregistrés,
 * `info` : afficher l'ensemble des informations du module,
 * `get` : demander au serveur les données de sortie d'un module,
@@ -57,6 +55,16 @@ Exemple : enregistrer un capteur de température avec seuil
 ```
 
 Le serveur répond à `register` par `ANSWER` indiquant le succès ou non de la requête.
+
+### `unregister`
+Le `"data"` de cette requête doit contenir le `"name"` du module à retirer.
+
+Le serveur répond par `ANSWER`.
+Si l'opération c'est déroulé normale le champ `status` vaudra `valid`.
+Sinon il  ou `fail`
+
+### `list`
+pas de data.
 
 ## Messages émis par le serveur
 
