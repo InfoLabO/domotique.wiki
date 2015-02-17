@@ -18,6 +18,7 @@ Les différents types de requêtes disponibles sont :
 * `info` : afficher l'ensemble des informations du module,
 * `get` : demander au serveur les données de sortie d'un module,
 * `set` : demander au serveur d'émettre les données d'entrée d'un module,
+* `result` : retourner la réponse à message émis par le serveur,
 * `throw` : transmettre un événement au serveur.
 
 Les requêtes `list`, `info`, `get`, `set` sont réservées aux modules de scripting / interface.
@@ -57,9 +58,10 @@ Exemple : enregistrer un capteur de température avec seuil
 Les différents types de messages émis disponibles sont :
 * `READ` : demander des données de sortie d'un module (suit typiquement un `get`),
 * `WRITE` : envoyer des données d'entrée à un module (suit typiquement un `set`),
+* `ANSWER` : répondre à la requête d'un module (suit typiquement `register`, `list`, `info`, `result`),
 * `NOTIFY` : notifier un module d'un événement (suit typiquement une requête `throw`).
 
+
 # TODO
-* Ajouter réponses module-serveur et serveur-module
 * Ajouter événements spécifiques émis par le serveur
 * Ajouter description de chaque message
