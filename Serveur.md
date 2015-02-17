@@ -23,7 +23,7 @@ Les différents types de requêtes disponibles sont :
 
 Les requêtes `list`, `info`, `get`, `set` sont réservées aux modules de scripting / interface.
 
-=== `register` ===
+### `register`
 
 `register` attend dans le champ data les informations suivantes :
 * `name` : identifiant unique du module (fourni pas le module et défini par l'utilisateur),
