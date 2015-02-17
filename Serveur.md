@@ -8,7 +8,7 @@ Les messages ont la même structure de base :
    "data": "zzz"
 }
 ```
-"xxx" étant un identifiant unique commençant par le `name` du module qui à initié la frame, "yyy" le type de message et "yyy" la structure contenant les informations associées.
+"xxx" étant un identifiant unique commençant par le `name` du module qui à initié la frame, "yyy" le type de message et "zzz" la structure contenant les informations associées.
 
 ## Requêtes auprès du serveur
 
