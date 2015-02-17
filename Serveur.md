@@ -58,3 +58,8 @@ Les différents types de messages émis disponibles sont :
 * `READ` : demander des données de sortie d'un module (suit typiquement un `get`),
 * `WRITE` : envoyer des données d'entrée à un module (suit typiquement un `set`),
 * `NOTIFY` : notifier un module d'un événement (suit typiquement une requête `throw`).
+
+# TODO
+* Ajouter réponses module-serveur et serveur-module
+* Ajouter événements spécifiques émis par le serveur
+* Ajouter description de chaque message
