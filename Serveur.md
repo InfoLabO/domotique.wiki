@@ -61,7 +61,11 @@ Les différents types de messages émis disponibles sont :
 * `ANSWER` : répondre à la requête d'un module (suit typiquement `register`, `list`, `info`, `result`),
 * `NOTIFY` : notifier un module d'un événement (suit typiquement une requête `throw`).
 
+## Événements
+
+Les événements suivants sont émis par le serveur :
+* `registration` : un module vient de s'enregistrer sur le serveur (suit typiquement un `register`),
+* `unregistration` : un module vient de se retirer du serveur (suit typiquement un `unregister` ou une fermeture sauvage de socket).
 
 # TODO
-* Ajouter événements spécifiques émis par le serveur
 * Ajouter description de chaque message
