@@ -13,7 +13,6 @@ Les messages ont la même structure de base :
 
 Les différents types de requêtes disponibles sont :
 * `register` : enregistrer un module auprès du serveur,
-
 voir section ci-dessous
 * `unregister` : retirer un module auprès du serveur,
 ** le `"data"` de cette requête doit contenir le `"name"` du module à retirer.
