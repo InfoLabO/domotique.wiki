@@ -13,7 +13,9 @@ Les messages ont la même structure de base :
 
 Les différents types de requêtes disponibles sont :
 * `register` : enregistrer un module auprès du serveur,
+** voir section ci-dessous
 * `unregister` : retirer un module auprès du serveur,
+** le `"data"` de cette requête doit contenir le `"name"` du module à retirer.
 * `list` : lister les modules enregistrés,
 * `info` : afficher l'ensemble des informations du module,
 * `get` : demander au serveur les données de sortie d'un module,
@@ -52,6 +54,8 @@ Exemple : enregistrer un capteur de température avec seuil
    }
 }
 ```
+
+Le serveur répond à `register` par `ANSWER` indiquant le succès ou non de la requête.
 
 ## Messages émis par le serveur
 
