@@ -4,5 +4,5 @@
 
 # Répartition :
 * Exemple de module / plugin : Allan, Aurélien, Joris
-* Langage de macro : Cyprien, Nicolas
-* Serveur : Bastien, Vivien.
+* Langage de macro : Cyprien, Nicolas, Corentin
+* Serveur, SDK : Bastien, Vivien.
